@@ -1,0 +1,23 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AllowSNSManagement",
+      "Effect": "Allow",
+      "Action": [
+        "sns:CreateTopic","sns:Subscribe","sns:GetTopicAttributes",
+        "sns:ListTopics","sns:Publish","sns:DeleteTopic"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "AllowS3NotificationConfig",
+      "Effect": "Allow",
+      "Action": [
+        "s3:PutBucketNotificationConfiguration",
+        "s3:GetBucketNotificationConfiguration"
+      ],
+      "Resource": "arn:aws:s3:::logs-nginx-mumbai-sai"
+    }
+  ]
+}
